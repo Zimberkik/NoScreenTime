@@ -4,6 +4,10 @@
 
 Не «сколько ты сидишь в телефоне», а наоборот — сколько экран отдыхал. Цифры обновляются сами раз в 30 секунд и переживают чистку статистики Android.
 
+## 📸 Screenshot
+
+![NoScreenTime](screenshots/noscreentime.jpg)
+
 ## Что делает
 
 - **Считает время с выключенным экраном** — через `UsageStats` (`SCREEN_INTERACTIVE` / `SCREEN_NON_INTERACTIVE`).
